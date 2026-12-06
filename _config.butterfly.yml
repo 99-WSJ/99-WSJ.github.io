@@ -81,6 +81,12 @@ aside:
     last_push_date: true
     sort_order:
 
+# 访客统计（不蒜子）：关闭，不向第三方计数服务发请求
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
 # 文章
 toc:
   post: true
