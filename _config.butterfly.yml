@@ -1,0 +1,123 @@
+# Butterfly 4.13 主题配置（覆盖默认项，其余保持主题默认）
+
+nav:
+  logo:
+  display_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-heart
+  # 友链: /link/ || fas fa-link
+  # 留言板: /comments/ || fas fa-comments
+
+# 暗色模式：跟随系统
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
+
+# 全文搜索
+search:
+  use: local_search
+  placeholder: 搜索文章
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    CDN:
+
+# 作者卡片（待补充）
+avatar:
+  img:
+  effect: false
+
+social:
+  fab fa-github: https://github.com/99-WSJ || Github
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 一句话简介（待补充）
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/99-WSJ
+  card_announcement:
+    enable: true
+    content: 欢迎来到我的博客，内容建设中。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_categories:
+    enable: true
+    limit: 8
+  card_tags:
+    enable: true
+    limit: 40
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+
+# 文章
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+
+post_copyright:
+  enable: true
+
+# 图片灯箱
+lightbox: fancybox
+
+# 代码块
+highlight_theme: darker
+highlight_copy: true
+highlight_lang: true
+highlight_shrink: false
+code_word_wrap: false
+highlight_linenumber: true
+
+# 评论：先关闭。启用步骤：仓库开启 Discussions，在 giscus.app 生成 repo_id / category_id 后填写，再把 use 改为 Giscus
+comments:
+  use:
+  text: true
+  lazyload: false
+  count: false
+
+giscus:
+  repo: 99-WSJ/99-WSJ.github.io
+  repo_id:
+  category_id:
+  light_theme: light
+  dark_theme: dark
+  js:
+  option:
+
+# 无刷新跳转
+pjax:
+  enable: true
